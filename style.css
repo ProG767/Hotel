@@ -1,0 +1,340 @@
+/* global */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: 'Trebuchet MS', Arial, sans-serif;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: white;
+}
+
+li {
+    list-style-type: none;
+}
+
+/* navigation */
+nav {
+    background: #333;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: stretch; /* clé : les enfants prennent toute la hauteur */
+    padding: 0 15px;
+}
+
+nav h1 {
+    display: flex;
+    align-items: center;
+ 
+}
+
+nav div {
+    display: flex;
+    align-items: stretch; /* UL prend la même hauteur que nav */
+   
+}
+
+nav ul {
+    display: flex;
+    align-items: stretch; /* LI prend aussi toute la hauteur */
+    height: 100%;
+}
+
+nav ul li {
+    display: flex;
+    align-items: center;
+    height: 100%;
+}
+
+nav ul li a {
+    display: flex;
+    align-items: center;
+    height: 100%;
+    padding: 0 20px;
+}
+
+nav ul li:hover {
+    background-color: grey;
+}
+
+
+/*bannière*/
+#banniere {
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background: url("images/showcase.jpg") no-repeat center center/cover;
+}
+
+#banniere h1, p {
+    color: #fff;
+    margin-bottom: 10px;
+    text-align: center;
+}
+
+#banniere h1 span, section .right span {
+    color: orange;
+}
+
+#banniere button, section .right button {
+    border: none;
+    padding: 10px ;
+    background: #000;
+    color: #fff;
+    font-weight: bold;
+}
+
+#banniere button:hover {
+    background-color: orange;
+}
+
+#banniere p {
+    font-size: 1.2em;
+}
+
+
+section {
+    height: 400px; 
+    display: flex;
+}
+
+section .left, section .right {
+flex: 1;
+}
+
+section .left {
+    background: url("images/photo-1.jpg") no-repeat center center/cover;
+}
+
+section .right {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: rgb(72, 69, 69);
+    text-align: center;
+}
+
+section .right h2 {
+     text-transform: uppercase;
+     color: #fff;
+}
+
+section .right p {
+    margin: 10px 0;
+}
+
+
+/*blocs*/
+
+#bloc {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    text-align: center;
+    height: 400px;
+    background-color: rgb(174, 173, 173);
+}
+
+#bloc .element {
+    flex:1; 
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    justify-content: center;
+    text-align: center;
+}
+
+#bloc .element:nth-child(2) {
+    background-color: rgb(181, 142, 71);
+
+}
+
+#bloc .element p {
+    color: #000;
+}
+
+footer {
+    background: #575454;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0;
+}
+
+footer p {
+margin: 20px 0;
+}
+
+
+#apropos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px 20px;
+}
+
+#apropos .gauche {
+    flex: 1.5;
+}
+
+#apropos .gauche p {
+    color: #000;
+    text-align: left;
+}
+
+#apropos .droite img {
+    width: 300px;
+    height: 300px;
+    border-radius: 70%;
+}
+
+#apropos .gauche h2 {
+    text-transform: uppercase;
+}
+
+#apropos .gauche span {
+    color: orange;
+}
+
+#client {
+    height: 600px;
+    background: url("images/test-bg.jpg") no-repeat center center/cover; 
+    margin-top: 20px 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+#client h3 {
+    color: #fff;
+    text-transform: uppercase;
+    text-shadow: 1px 1px 1px black;
+    font-size: 24px;
+}
+
+#client .haut img, #client .bas img {
+    width: 70px;
+    margin: 5px;
+    border-radius: 70%;
+}
+
+#client .haut, #client .bas {
+    width: 80% ;
+    background-color: rgb(215, 172, 93);
+    margin: 10px 0;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 5px;
+    opacity: 0.7;
+}
+
+
+#client .haut p, #client .bas p {
+    text-align:left;
+    color: #000;
+}
+
+
+#contact {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+}
+
+#contact h1, #contact p {
+    text-align: left;
+    color: #000;
+}
+
+#contact form div {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 10px;
+}
+
+#contact form input {
+    width: 800px;
+    height: 40px;
+}
+
+#contact form textarea {
+    width: 800px;
+    height: 200px;
+}
+
+#contact form input[type='submit']{
+    width: 100px;
+    margin-top: 5px;
+    border: none; 
+    background-color: #575454;
+    color: white;
+    cursor: pointer;
+}
+
+
+#contact form input[type='submit']:hover {
+    background-color: #333;
+}
+
+
+
+
+
+/*media query*/
+@media (max-width: 768px) {
+    nav, nav ul, #bloc, #bloc .element {
+        display:flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+    }
+
+    #bloc {
+        padding-top: 10px;
+    
+
+    section .left, #apropos img {
+        display: none;
+    }
+
+    nav {
+        position:relative;
+    }
+
+    #apropos {
+        margin: 0;
+        text-align: center ;
+        padding: 0 10px;
+    }
+
+    #contact {
+        width: 100%;
+    }
+
+    #contact form {
+        width: 100%;
+    }
+
+    #contact form div {
+        width: 90%;
+         margin: 0 10px;
+    }
+
+    #contact form div input, #contact form div textarea {
+        width: 90%;
+    }
+}
+
+
